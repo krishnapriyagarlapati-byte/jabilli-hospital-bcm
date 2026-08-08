@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jabilli Hospital | Premium Multi-Speciality Care in Rajahmundry</title>
+    <meta name="description" content="Experience premium healthcare at Jabilli Hospital with advanced departments, compassionate doctors, and 24/7 emergency support.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header id="header">
+        <a href="#home" class="logo">
+            <i class="fa-solid fa-hospital-user logo-icon"></i>
+            <span>JABILLI HOSPITAL</span>
+        </a>
+
+        <nav id="navbar">
+            <ul>
+                <li><a href="#home" class="nav-link active">Home</a></li>
+                <li><a href="#departments" class="nav-link">Departments</a></li>
+                <li><a href="#doctors" class="nav-link">Doctors</a></li>
+                <li><a href="#facilities" class="nav-link">Facilities</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+        </nav>
+
+        <div class="header-right">
+            <a href="tel:+917989222741" class="emergency-btn">
+                <i class="fa-solid fa-phone-volume"></i> Emergency 24/7
+            </a>
+            <button class="mobile-toggle" id="mobileToggle" aria-label="Toggle Navigation">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero" id="home">
+            <div class="hero-copy">
+                <span class="eyebrow"><i class="fa-solid fa-shield-halved"></i> Trusted healthcare partner</span>
+                <h1>Premium care for every stage of life.</h1>
+                <p>Discover a calm, modern hospital experience in Rajahmundry with advanced diagnostics, compassionate specialists, and 24/7 emergency support.</p>
+                <div class="hero-actions">
+                    <button class="btn-primary" onclick="openAppointmentModal()">
+                        <i class="fa-solid fa-calendar-check"></i> Book Appointment
+                    </button>
+                    <a href="#doctors" class="btn-secondary">
+                        <i class="fa-solid fa-user-doctor"></i> Meet Our Doctors
+                    </a>
+                </div>
+                <div class="hero-highlights">
+                    <div>
+                        <strong>24/7</strong>
+                        <span>Emergency</span>
+                    </div>
+                    <div>
+                        <strong>50+</strong>
+                        <span>Comfortable Beds</span>
+                    </div>
+                    <div>
+                        <strong>25+</strong>
+                        <span>Specialists</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="hero-visual">
+                <div class="hero-image-card">
+                    <img src="https://images.unsplash.com/photo-1505751172876-fa1923c5c528?auto=format&fit=crop&w=900&q=80" alt="Doctor portrait">
+                    <div class="floating-badge">
+                        <i class="fa-solid fa-award"></i>
+                        <div>
+                            <strong>Top Rated</strong>
+                            <span>Bhadrachalam Healthcare</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="quick-services">
+            <div class="card">
+                <div class="card-icon"><i class="fa-solid fa-truck-medical"></i></div>
+                <h3>24/7 Emergency</h3>
+                <p>Immediate care and ambulance support whenever you need it most.</p>
+            </div>
+            <div class="card">
+                <div class="card-icon"><i class="fa-solid fa-laptop-medical"></i></div>
+                <h3>Easy Appointments</h3>
+                <p>Book consultations quickly with just a few taps.</p>
+            </div>
+            <div class="card">
+                <div class="card-icon"><i class="fa-solid fa-user-nurse"></i></div>
+                <h3>Expert Specialists</h3>
+                <p>Trusted doctors committed to precision care and patient comfort.</p>
+            </div>
+            <div class="card">
+                <div class="card-icon"><i class="fa-solid fa-microscope"></i></div>
+                <h3>Advanced Diagnostics</h3>
+                <p>Modern labs and imaging for faster and more accurate diagnosis.</p>
+            </div>
+        </section>
+
+        <section class="about-section" id="about">
+            <div class="about-content">
+                <span class="section-tag">Why choose us</span>
+                <h2>Healing with technology, compassion, and excellence.</h2>
+                <p>At Jabilli Hospital, we combine patient-first care with advanced infrastructure to deliver a premium experience from the first consultation to recovery.</p>
+                <ul class="feature-list">
+                    <li><i class="fa-solid fa-circle-check"></i> Dedicated emergency and critical care services</li>
+                    <li><i class="fa-solid fa-circle-check"></i> Comfort-focused inpatient and outpatient facilities</li>
+                    <li><i class="fa-solid fa-circle-check"></i> Personalized treatment plans from expert specialists</li>
+                </ul>
+            </div>
+            <div class="about-card">
+                <h3>Patient-first approach</h3>
+                <p>We focus on comfort, clarity, and outcomes to make every visit reassuring and efficient.</p>
+                <a href="tel:+917989222741" class="text-link"><i class="fa-solid fa-phone"></i> Call now: +91 79892 22741</a>
+            </div>
+        </section>
+
+        <section class="section-block" id="departments">
+            <div class="section-title">
+                <span class="section-tag">Specialised medicine</span>
+                <h2>Clinical departments designed for complete care</h2>
+            </div>
+            <div class="dept-grid">
+                <article class="dept-card">
+                    <div class="dept-icon"><i class="fa-solid fa-person-breastfeeding"></i></div>
+                    <h3>Gynecology & Obstetrics</h3>
+                    <p>Comprehensive maternity care, women’s wellness, and laparoscopic procedures.</p>
+                    <button class="dept-btn" onclick="openAppointmentModal('Gynecology')">Book Consultation</button>
+                </article>
+                <article class="dept-card">
+                    <div class="dept-icon"><i class="fa-solid fa-baby"></i></div>
+                    <h3>Pediatrics & Neonatology</h3>
+                    <p>Expert newborn and child care with precise treatment plans.</p>
+                    <button class="dept-btn" onclick="openAppointmentModal('Pediatrics')">Book Consultation</button>
+                </article>
+                <article class="dept-card">
+                    <div class="dept-icon"><i class="fa-solid fa-stethoscope"></i></div>
+                    <h3>General Medicine</h3>
+                    <p>Trusted diagnosis and ongoing treatment for acute and chronic conditions.</p>
+                    <button class="dept-btn" onclick="openAppointmentModal('General Medicine')">Book Consultation</button>
+                </article>
+                <article class="dept-card">
+                    <div class="dept-icon"><i class="fa-solid fa-bone"></i></div>
+                    <h3>Orthopedics & Trauma</h3>
+                    <p>Advanced fracture care, spine solutions, and joint treatments.</p>
+                    <button class="dept-btn" onclick="openAppointmentModal('Orthopedics')">Book Consultation</button>
+                </article>
+                <article class="dept-card">
+                    <div class="dept-icon"><i class="fa-solid fa-heart-pulse"></i></div>
+                    <h3>Cardiology Care</h3>
+                    <p>Preventive cardiac assessments, diagnostics, and heart wellness support.</p>
+                    <button class="dept-btn" onclick="openAppointmentModal('Cardiology')">Book Consultation</button>
+                </article>
+                <article class="dept-card">
+                    <div class="dept-icon"><i class="fa-solid fa-kit-medical"></i></div>
+                    <h3>Emergency & Trauma</h3>
+                    <p>Round-the-clock emergency care backed by modern critical care services.</p>
+                    <button class="dept-btn" onclick="openAppointmentModal('Emergency')">Book Consultation</button>
+                </article>
+            </div>
+        </section>
+
+        <section class="section-block" id="doctors">
+            <div class="section-title">
+                <span class="section-tag">Expert team</span>
+                <h2>Meet our specialists</h2>
+            </div>
+            <div class="doctor-grid">
+                <article class="doctor-card">
+                    <img src="https://images.unsplash.com/photo-1559839734-2b71ea197ec2?auto=format&fit=crop&w=900&q=80" alt="Doctor portrait">
+                    <div class="doctor-info">
+                        <h3>Dr. Chandini</h3>
+                        <span class="spec">MS (OBG) · Gynecologist & Obstetrician</span>
+                        <p>12+ years of experience in women’s wellness, maternity care, and advanced gynecological procedures.</p>
+                        <button class="doc-book-btn" onclick="openAppointmentModal('Gynecology')"><i class="fa-solid fa-calendar-plus"></i> Book Appointment</button>
+                    </div>
+                </article>
+                <article class="doctor-card">
+                    <img src="https://images.unsplash.com/photo-1612349317150-e413f6a5b16d?auto=format&fit=crop&w=900&q=80" alt="Doctor portrait">
+                    <div class="doctor-info">
+                        <h3>Dr. Vijaya Babu</h3>
+                        <span class="spec">MD (Pediatrics) · Senior Pediatrician</span>
+                        <p>15+ years helping children and families with compassionate, evidence-based care.</p>
+                        <button class="doc-book-btn" onclick="openAppointmentModal('Pediatrics')"><i class="fa-solid fa-calendar-plus"></i> Book Appointment</button>
+                    </div>
+                </article>
+                <article class="doctor-card">
+                    <img src="https://images.unsplash.com/photo-1584515933487-779824d29309?auto=format&fit=crop&w=900&q=80" alt="Doctor portrait">
+                    <div class="doctor-info">
+                        <h3>Dr. Satish</h3>
+                        <span class="spec">MS · General & Laparoscopic Surgeon</span>
+                        <p>Expert in advanced surgical care, minimally invasive techniques, and fast recovery plans.</p>
+                        <button class="doc-book-btn" onclick="openAppointmentModal('General Surgery')"><i class="fa-solid fa-calendar-plus"></i> Book Appointment</button>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <section class="section-block" id="facilities">
+            <div class="section-title">
+                <span class="section-tag">Modern infrastructure</span>
+                <h2>Facilities designed for comfort and confidence</h2>
+            </div>
+            <div class="facilities-grid">
+                <div class="facility-box">
+                    <i class="fa-solid fa-bed-pulse"></i>
+                    <h4>50+ Modular Beds</h4>
+                    <p>Clean, calm, and thoughtfully designed rooms for a soothing recovery journey.</p>
+                </div>
+                <div class="facility-box">
+                    <i class="fa-solid fa-vial-virus"></i>
+                    <h4>24/7 Diagnostic Lab</h4>
+                    <p>Fully equipped pathology, microbiology, and biochemistry services.</p>
+                </div>
+                <div class="facility-box">
+                    <i class="fa-solid fa-x-ray"></i>
+                    <h4>Digital Imaging</h4>
+                    <p>High-resolution X-ray, ultrasound, and diagnostic imaging support.</p>
+                </div>
+                <div class="facility-box">
+                    <i class="fa-solid fa-pills"></i>
+                    <h4>Round-the-Clock Pharmacy</h4>
+                    <p>Access to genuine medicines and trusted pharmacy support anytime.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="stats-section">
+            <div><h2>50+</h2><p>Hospital beds</p></div>
+            <div><h2>25+</h2><p>Specialist doctors</p></div>
+            <div><h2>24/7</h2><p>Emergency care</p></div>
+            <div><h2>10k+</h2><p>Happy patients</p></div>
+        </section>
+
+        <section class="cta-section">
+            <h2>Your health deserves a premium experience.</h2>
+            <p>Schedule your visit with our specialists or contact us for urgent assistance today.</p>
+            <div class="cta-actions">
+                <button class="btn-primary" onclick="openAppointmentModal()"><i class="fa-solid fa-calendar-check"></i> Schedule Appointment</button>
+                <a href="tel:+917989222741" class="btn-secondary"><i class="fa-solid fa-phone"></i> Call +91 79892 22741</a>
+            </div>
+        </section>
+    </main>
+
+    <footer id="contact">
+        <div class="footer-container">
+            <div class="footer-col">
+                <a href="#home" class="logo light-logo">
+                    <i class="fa-solid fa-hospital-user"></i>
+                    <span>JABILLI HOSPITAL</span>
+                </a>
+                <p>Premium multi-speciality care with modern infrastructure, compassionate doctors, and 24/7 emergency support.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#departments">Departments</a></li>
+                    <li><a href="#doctors">Doctors</a></li>
+                    <li><a href="#facilities">Facilities</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Contact Info</h4>
+                <p><i class="fa-solid fa-phone"></i> +91 79892 22741</p>
+                <p><i class="fa-solid fa-envelope"></i> info@jabillihospital.com</p>
+                <p><i class="fa-solid fa-location-dot"></i> Bhadrachalam, Telangana.</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Jabilli Multi Speciality Hospital. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <a href="https://wa.me/917989222741?text=Hello%20Jabilli%20Hospital%2C%20I%20want%20to%20inquire%20about%20medical%20services." class="whatsapp" target="_blank" aria-label="Chat on WhatsApp">
+        <i class="fa-brands fa-whatsapp"></i>
+    </a>
+
+    <div class="modal-overlay" id="appointmentModal">
+        <div class="modal-card">
+            <button class="modal-close" onclick="closeAppointmentModal()" aria-label="Close appointment modal">&times;</button>
+            <div class="modal-header">
+                <i class="fa-solid fa-calendar-check"></i>
+                <h3>Book an Appointment</h3>
+                <p>Share your details and we’ll help you get started right away.</p>
+            </div>
+            <form id="appointmentForm" onsubmit="handleAppointmentSubmit(event)">
+                <div class="form-group">
+                    <label for="patientName">Patient Full Name</label>
+                    <input type="text" id="patientName" required placeholder="Enter full name">
+                </div>
+                <div class="form-group">
+                    <label for="patientPhone">Phone Number</label>
+                    <input type="tel" id="patientPhone" required placeholder="+91 98765 43210">
+                </div>
+                <div class="form-group">
+                    <label for="deptSelect">Department</label>
+                    <select id="deptSelect">
+                        <option value="Gynecology">Gynecology</option>
+                        <option value="Pediatrics">Pediatrics</option>
+                        <option value="General Medicine">General Medicine</option>
+                        <option value="General Surgery">General Surgery</option>
+                        <option value="Orthopedics">Orthopedics</option>
+                        <option value="Cardiology">Cardiology</option>
+                        <option value="Emergency">Emergency</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="apptTime">Preferred Time</label>
+                    <select id="apptTime">
+                        <option value="10:00 AM">10:00 AM</option>
+                        <option value="12:00 PM">12:00 PM</option>
+                        <option value="03:00 PM">03:00 PM</option>
+                        <option value="05:00 PM">05:00 PM</option>
+                        <option value="07:00 PM">07:00 PM</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="patientDesc">How can we help?</label>
+                    <textarea id="patientDesc" rows="4" placeholder="Briefly describe your concern"></textarea>
+                </div>
+                <button type="submit" class="submit-btn">
+                    <i class="fa-solid fa-paper-plane"></i> Confirm Booking
+                </button>
+            </form>
+        </div>
+    </div>
+
+    <div class="toast" id="toast">
+        <i class="fa-solid fa-circle-check"></i>
+        <span id="toastMsg">Appointment request received.</span>
+    </div>
+
+    <script src="index.js"></script>
+</body>
+</html>
